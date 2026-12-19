@@ -6,6 +6,7 @@ book = "Dune Messiah"
 author = "Frank Herbert"
 finished = 2026-11-24
 rating = "★★★★☆"
+location = "San Francisco, CA"
 +++
 
 The very first chapter of _Dune Messiah_ describes, offhandedly, "the

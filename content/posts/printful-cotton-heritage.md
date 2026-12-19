@@ -4,6 +4,7 @@ date = 2026-12-19T00:15:00-08:00
 description = "Two short recommendations."
 [extra]
 type = "post"
+location = "Los Angeles, CA"
 +++
 
 Two short recommendations:
